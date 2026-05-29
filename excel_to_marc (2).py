@@ -708,7 +708,7 @@ class App(tk.Tk):
                        relief="solid", bd=1)
         ent.grid(row=row, column=1, sticky="ew", pady=3)
         btn = tk.Button(parent, text="Browse…", font=FONT_BODY,
-                        bg=ACCENT, fg="white", activebackground=ACCENT_H,
+                        bg=ACCENT, fg="black", activebackground=ACCENT_H,
                         activeforeground="white", relief="flat",
                         padx=10, command=cmd, cursor="hand2")
         btn.grid(row=row, column=2, sticky="w", padx=(8, 0), pady=3)
@@ -793,7 +793,7 @@ class App(tk.Tk):
         self._convert_btn = tk.Button(
             btn_frame, text="▶  Convert to MARC XML",
             font=("Segoe UI", 11, "bold"),
-            bg=ACCENT, fg="white",
+            bg=ACCENT, fg="black",
             activebackground=ACCENT_H, activeforeground="white",
             relief="flat", padx=20, pady=7,
             cursor="hand2", command=self._start_conversion)
